@@ -1,0 +1,32 @@
+# Git и IDE
+.git/
+.idea/
+.vscode/
+
+# Логи и кэш
+*.log
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cashe/
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Тесты и локальные настройки
+#tests/
+local_settings.py
+#*.env
+#.env
+
+# Документация и сборка
+docs/
+build/
+dist/
+*.egg-info/
+
+# Прочие системные файлы
+.DS_Store
