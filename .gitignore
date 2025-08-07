@@ -1,0 +1,40 @@
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+.venv*/
+.Python
+
+# Переменные окружения
+.env
+*.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Логи и базы данных
+*.log
+*.sqlite3
+
+# Тестовые покрытия и сборки
+.coverage
+htmlcov/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+test.*
+
+# Документация
+docs/_build/
+
+# Системные файлы
+.DS_Store
